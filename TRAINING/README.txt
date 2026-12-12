@@ -66,13 +66,25 @@ Full visual interpretation criteria (shape, tone, texture, border, context,
 temporal behavior) for each class are described in
 "Chave_de_Classificacao_TESE.pdf".
 
+Version history
+---------------
+  v2.0.1 : the classification key (PDF) was replaced by its complete
+           version, the same as on GitHub; the 2024 accuracy images were
+           replaced by the values of the ratio estimator of Stehman (2014);
+           the note on the accuracy estimators and the link to the GitHub
+           repository were added. The samples are the same as in v2.0.0.
+  v1.1.1 : previous version.
+
 Citation
 --------
 This dataset is part of an ongoing Master's thesis at the National
 Institute for Space Research (INPE), Brazil, and has not yet been
-published in a journal or conference. Please cite it via its Zenodo DOI:
+published in a journal or conference. Please cite it via its Zenodo
+record (versions 1.1.1, 2.0.0 and later):
 
-  DOI: 10.5281/zenodo.22759288
+  DOI: 10.5281/zenodo.22759288 (version 1.1.1)
+  The same samples are also available on GitHub:
+  https://github.com/mviniciusgs/Land-Cover-and-Land-Use-Classification-Samples-Alto-Jurua-Brazil-2018-2024
 
 License: CC-BY 4.0 (Creative Commons Attribution 4.0 International)
 
